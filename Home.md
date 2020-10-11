@@ -1,0 +1,1 @@
+This wiki contains information about all items and blocks.
